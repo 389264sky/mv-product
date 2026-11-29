@@ -29,3 +29,5 @@ xiaojiu-yihu/out/flick.npy
 xiaojiu-yihu/out/flick.done
 xiaojiu-yihu/out/fr/
 xiaojiu-yihu/out/dbg.py
+# dongmian：日志不进仓库
+dongmian/**/*.log
