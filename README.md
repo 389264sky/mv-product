@@ -12,6 +12,7 @@
 | <a href="jingzhe-full/"><img src="jingzhe-full/out/封面.png" width="320"></a> | **[惊蛰](jingzhe-full/)**<br>歌：《惊蛰》音阙诗听 / 王梓钰<br>约 4 分 2 秒 | 冬夜冰湖下一粒火种，复燃成山火、惊雷、整个宇宙；春天化成锦鲤游过古镇，跃过龙门化成金龙飞回星海。同一段歌词唱两遍，画面走冬、春两个季节；每一帧都是代码画的（Canvas 2D、three.js 着色器）。<br>[使用说明](jingzhe-full/README.md)（草稿 130 MB 超过 GitHub 上限，没放进仓库，要自己渲） |
 | <a href="jensen-return/"><img src="jensen-return/out/封面.jpg" width="320"></a> | **[黄仁勋，回来了](jensen-return/)**<br>音乐：《Victory》Two Steps From Hell<br>约 1 分 36 秒 | 黑白漫画分格的短片，只讲 2026 年 11 月 23 日英伟达董事会全票恢复黄仁勋职务这一天：公告付印、全票举手、皮衣走廊、芯片重新亮起绿色。人物由 AI 辅助生成，部分画面为艺术演绎。<br>[使用说明](jensen-return/README.md) · [草稿视频](jensen-return/out/mv_草稿.mp4) |
 | <a href="xiaojiu-yihu/"><img src="xiaojiu-yihu/发布/封面_横屏_1920x1080.jpg" width="320"></a> | **[小酒一壶](xiaojiu-yihu/)**<br>歌：《小酒一壶》灼夭 / 小田音乐社<br>约 4 分 3 秒 | 壶中天地：公子化鹤，从杯中山水飞出去，青绿群峰、沧海孤舟、月下巨壶、大雪千里，第二段再换一重天地，最后一杯饮尽、群山缩回杯里。3D 青绿描金，54 个镜头全是代码画的（three.js），歌词在右下角逐字亮起。<br>[使用说明](xiaojiu-yihu/README.md)（草稿 157 MB 超过 GitHub 上限，没放进仓库，要自己渲） |
+| <a href="dongmian/"><img src="dongmian/out/cover/封面_16x9.jpg" width="320"></a> | **[冬眠](dongmian/)**<br>歌：《冬眠》司南<br>约 4 分 30 秒 | 雪夜阁楼，小睡鼠眠眠围着燕子留下的红白围巾，捧一杯凉掉的甜咖啡；燕子陪她过的春天蝴蝶、仲夏弯月、秋末落叶一页一页翻回来又飞走，暴雪吹散这场梦，她攥着燕羽一个人睡去。羊毛毡定格动画风格，片中的字按真实笔顺写出来；每一帧都是代码画的（three.js）。<br>[草稿视频](dongmian/out/mv_草稿.mp4)（还没有使用说明和 scripts/，暂时不能自己渲） |
 
 ## 获取项目
 
