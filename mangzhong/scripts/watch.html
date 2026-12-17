@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8">
+<title>MV 审片</title>
+<style>
+body{margin:0;background:#101217;color:#eee;font:15px system-ui}
+main{display:grid;grid-template-rows:minmax(0,1fr) auto;height:100dvh}
+video{width:100%;height:100%}
+footer{display:flex;align-items:center;gap:1rem;padding:14px;flex-wrap:wrap}
+span{margin-right:auto}button{color:inherit;background:#26354b;border:0;border-radius:6px;padding:8px 14px;cursor:pointer}
+output{color:#ffdc92}
+</style>
+<main><video controls playsinline></video>
+<footer><span></span><output></output><button>记录意见 (N)</button></footer></main>
+<script type="module">
+const video=document.querySelector('video'), status=document.querySelector('output')
+const data=await (await fetch('/watch.json')).json()
+video.src=data.src
+function at(){
+  const t=video.currentTime+data.offset
+  const {shot,scene}=data.shots.findLast(s=>s.start<=t) || {}
+  const {line,lyric}=data.lines.findLast(s=>s.start<=t && s.end>t) || {}
+  return {t,shot,scene,line,lyric,bar:data.bars.filter(x=>x<=t).length}
+}
+function display(){
+  const s=at()
+  document.querySelector('span').textContent=[s.t.toFixed(2)+'s','bar'+s.bar,s.shot,s.lyric].filter(Boolean).join('  ·  ')
+}
+video.ontimeupdate=display
+video.onerror=()=>status.textContent='无法播放，请检查文件和浏览器编码支持'
+async function note(){
+  video.pause()
+  const data=at(), text=prompt('在 '+data.t.toFixed(2)+' 秒处的意见')
+  if(!text?.trim())return
+  try {
+    const result=await fetch('/feedback',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({...data,text})})
+    if(!result.ok)throw Error()
+    status.textContent='已记录 #'+(await result.json()).id
+  }catch{status.textContent='写入失败，请检查预览服务'}
+}
+document.querySelector('button').onclick=note
+document.onkeydown=e=>{
+  if(e.repeat || e.ctrlKey || e.metaKey || e.altKey)return
+  if(e.key.toLowerCase()==='n')return note()
+  if(e.key===' '){e.preventDefault(); video.paused?video.play():video.pause()}
+  if(['ArrowLeft','ArrowRight'].includes(e.key)){
+    e.preventDefault()
+    const t=at().t
+    const point=e.key==='ArrowLeft'?data.bars.findLast(x=>x<t-.1):data.bars.find(x=>x>t+.1)
+    if(point!=null)video.currentTime=point-data.offset
+  }
+}
+</script></html>

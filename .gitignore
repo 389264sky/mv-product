@@ -31,3 +31,12 @@ xiaojiu-yihu/out/fr/
 xiaojiu-yihu/out/dbg.py
 # dongmian：日志不进仓库
 dongmian/**/*.log
+# mangzhong：VRM 角色禁止再分发；视频与私有归档超过 GitHub 上限；Blender 导出与烘焙缓存可重建、日志不进仓库
+mangzhong/assets/vrm/
+mangzhong/blender/assets/
+mangzhong/out/bake/
+mangzhong/out/blender/
+mangzhong/out/.blender/
+mangzhong/out/*.mp4
+mangzhong/out/*.tar.gz
+mangzhong/**/*.log

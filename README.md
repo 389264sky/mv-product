@@ -13,6 +13,7 @@
 | <a href="jensen-return/"><img src="jensen-return/out/封面.jpg" width="320"></a> | **[黄仁勋，回来了](jensen-return/)**<br>音乐：《Victory》Two Steps From Hell<br>约 1 分 36 秒 | 黑白漫画分格的短片，只讲 2026 年 11 月 23 日英伟达董事会全票恢复黄仁勋职务这一天：公告付印、全票举手、皮衣走廊、芯片重新亮起绿色。人物由 AI 辅助生成，部分画面为艺术演绎。<br>[使用说明](jensen-return/README.md) · [草稿视频](jensen-return/out/mv_草稿.mp4) |
 | <a href="xiaojiu-yihu/"><img src="xiaojiu-yihu/发布/封面_横屏_1920x1080.jpg" width="320"></a> | **[小酒一壶](xiaojiu-yihu/)**<br>歌：《小酒一壶》灼夭 / 小田音乐社<br>约 4 分 3 秒 | 壶中天地：公子化鹤，从杯中山水飞出去，青绿群峰、沧海孤舟、月下巨壶、大雪千里，第二段再换一重天地，最后一杯饮尽、群山缩回杯里。3D 青绿描金，54 个镜头全是代码画的（three.js），歌词在右下角逐字亮起。<br>[使用说明](xiaojiu-yihu/README.md)（草稿 157 MB 超过 GitHub 上限，没放进仓库，要自己渲） |
 | <a href="dongmian/"><img src="dongmian/out/cover/封面_16x9.jpg" width="320"></a> | **[冬眠](dongmian/)**<br>歌：《冬眠》司南<br>约 4 分 30 秒 | 雪夜阁楼，小睡鼠眠眠围着燕子留下的红白围巾，捧一杯凉掉的甜咖啡；燕子陪她过的春天蝴蝶、仲夏弯月、秋末落叶一页一页翻回来又飞走，暴雪吹散这场梦，她攥着燕羽一个人睡去。羊毛毡定格动画风格，片中的字按真实笔顺写出来；每一帧都是代码画的（three.js）。<br>[草稿视频](dongmian/out/mv_草稿.mp4)（还没有使用说明和 scripts/，暂时不能自己渲） |
+| <a href="mangzhong/"><img src="mangzhong/out/cover_16x9.png" width="320"></a> | **[芒种](mangzhong/)**<br>歌：《芒种》音阙诗听 / 赵方婧<br>约 3 分 36 秒 | 芒种，有「收」，亦有「种」：江南古镇河埠头一盏纸莲灯烧尽旧信，前世春雨古桥、苦海金莲、水田种莲、山寺长廊与万灯星河，55 个镜头用工笔重彩 × 3D 光影代码生成（three.js + 可选 Blender EEVEE 光影底图），歌词在右下角逐字亮起。<br>[使用说明](mangzhong/README.md)（视频超过 GitHub 单文件上限且角色 VRM 禁止再分发，需自备 VRM 模型后预览或渲染） |
 
 ## 获取项目
 
